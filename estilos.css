@@ -1,0 +1,17 @@
+:root{--fondo:#eef1f4;--papel:#fff;--tinta:#1d2b3a;--petroleo:#1f3a4d;--verde:#0f766e;--oro:#c2a15a;--borde:#d5dce3}
+body{font-family:'Source Sans 3',system-ui,sans-serif;background:var(--fondo);color:var(--tinta)}
+h1,h2,h3,.navbar-brand{font-family:'Libre Baskerville',Georgia,serif}
+.barra,.pie{background:var(--petroleo)}
+.barra{border-bottom:3px solid var(--oro)}
+.caja,.card,.accordion{background:var(--papel);border:1px solid var(--borde);box-shadow:0 4px 14px rgba(31,58,77,.06)}
+.btn-marca{--bs-btn-bg:#0f766e;--bs-btn-border-color:#0f766e;--bs-btn-color:#fff;--bs-btn-hover-bg:#115e59;--bs-btn-hover-color:#fff;--bs-btn-hover-border-color:#115e59;--bs-btn-active-bg:#115e59;--bs-btn-active-color:#fff}
+.icono{color:var(--verde);font-size:2rem}
+.carousel-item img{height:430px;object-fit:cover}
+.carousel-caption{background:rgba(31,58,77,.88);border-radius:.5rem;padding:1rem}
+.foto{height:210px;object-fit:cover}
+.retrato{width:140px;height:140px;object-fit:cover;border:3px solid var(--oro)}
+.lateral{top:90px}
+.list-group{--bs-list-group-active-bg:#1f3a4d;--bs-list-group-active-border-color:#1f3a4d}
+section[id],article[id]{scroll-margin-top:90px}
+.nav-tabs .nav-link{color:var(--petroleo)}
+@media(max-width:576px){.carousel-item img{height:300px}.carousel-caption p{display:none}}
